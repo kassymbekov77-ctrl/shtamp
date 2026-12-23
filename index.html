@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Штамп</title>
+    <meta name="description" content="Сколько дней вы провели в каждой стране" />
+    <meta name="theme-color" content="#2A3BD0" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Штамп" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <style>
+      html, body { height: 100%; }
+      body { margin: 0; overflow: hidden; background: #2A3BD0; overscroll-behavior: none; }
+      #root { display: flex; height: 100%; flex: 1; }
+      input { outline-offset: 2px; }
+    </style>
+  <link rel="icon" href="./favicon.ico"/></head>
+  <body>
+    <noscript>Для работы нужен JavaScript.</noscript>
+    <div id="root"></div>
+  <script src="./_expo/static/js/web/index-d5a8c33aadf75579d43c2b030d2e7806.js" defer></script>
+<script>
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+navigator.storage?.persist?.();
+</script></body>
+</html>
