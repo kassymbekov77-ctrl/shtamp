@@ -30,7 +30,7 @@
     <div id="root"></div>
   <script src="./_expo/static/js/web/index-6cdaf7564bf6f51ced0e46f380878e1f.js" defer></script>
 <script>
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' });
 navigator.storage?.persist?.();
 </script></body>
 </html>
