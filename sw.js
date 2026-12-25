@@ -1,5 +1,5 @@
-const CACHE = 'shtamp-e21c4999b6e2';
-const FILES = ["./","./_expo/static/js/web/index-6cdaf7564bf6f51ced0e46f380878e1f.js","./favicon.ico","./fonts/jetbrains-mono-LICENSE.txt","./fonts/jetbrains-mono-cyrillic.woff2","./fonts/jetbrains-mono-latin.woff2","./fonts/onest-LICENSE.txt","./fonts/onest-cyrillic.woff2","./fonts/onest-latin.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.json"];
+const CACHE = 'shtamp-55ca11223f8d';
+const FILES = ["./","./_expo/static/js/web/index-b7eb6ed6cdc70f1ce126bedaea93185d.js","./favicon.ico","./fonts/jetbrains-mono-LICENSE.txt","./fonts/jetbrains-mono-cyrillic.woff2","./fonts/jetbrains-mono-latin.woff2","./fonts/onest-LICENSE.txt","./fonts/onest-cyrillic.woff2","./fonts/onest-latin.woff2","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.json"];
 // cache: 'reload' берёт файлы с сайта, а не из памяти браузера: иначе в новую версию попадали старые файлы.
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
