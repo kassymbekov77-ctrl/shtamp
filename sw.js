@@ -1,5 +1,5 @@
-const CACHE = 'shtamp-3e67038ad641';
-const FILES = ["./","./_expo/static/js/web/index-d5a8c33aadf75579d43c2b030d2e7806.js","./favicon.ico","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.json"];
+const CACHE = 'shtamp-3a642c0596d0';
+const FILES = ["./","./_expo/static/js/web/index-072f67356929e02131beb967870ef0ed.js","./favicon.ico","./icon-180.png","./icon-192.png","./icon-512.png","./index.html","./manifest.json"];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
 });
